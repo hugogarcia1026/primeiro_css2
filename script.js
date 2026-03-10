@@ -38,7 +38,6 @@ function areaQuadrado() {
     console.log(num9 * num9)
 }
 
-
 function areaRetangulo() {
     let num10
     let num11
@@ -90,8 +89,8 @@ function areacoroaCircular() {
     let num21
     num20 = parseInt(document.getElementById('20').value)
     num21 = parseInt(document.getElementById('21').value)
-    document.getElementById('resultado11').innerText = 3.14 * ((num20**2) - (num21**2))
-    
+    document.getElementById('resultado11').innerText = 3.14 * ((num20 ** 2) - (num21 ** 2))
+
 }
 
 function areaEclipse() {
