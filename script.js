@@ -30,3 +30,70 @@ function area(){
     document.getElementById('resultado4').innerText = num7*num8/2
     console.log(num7*num8/2)
 }
+
+function areaq(){
+    let num9
+    num9 = parseInt (document.getElementById('9').value)
+    document.getElementById('resultado5').innerText = num9*num9
+    console.log(num9*num9)
+}
+
+function arear(){
+    let num10
+    let num11
+    num10 = parseInt (document.getElementById('10').value)
+    num11 = parseInt (document.getElementById('11').value)
+    document.getElementById('resultado6').innerText = num10*num11
+    console.log(num10*num11)
+}
+
+function areat(){
+    let num12
+    let num13
+    let num14
+    num12 = parseInt (document.getElementById('12').value)
+    num13 = parseInt (document.getElementById('13').value)
+    num14 = parseInt (document.getElementById('14').value)
+    document.getElementById('resultado7').innerText = (num12*num13) / 2
+    console.log(((num12+num13)*num14) / 2)
+}
+
+function areal(){
+    let num15
+    let num16
+    num15 = parseInt (document.getElementById('15').value)
+    num16 = parseInt (document.getElementById('16').value)
+    document.getElementById('resultado8').innerText = (num15*num15)*(num16)
+    console.log((num15*num15)*(num16))
+   
+}
+
+function areac(){
+    let num17
+    num17 = parseInt (document.getElementById('17').value)
+    document.getElementById('resultado9').innerText = (3.14)*(num17*num17)
+    console.log((3.14)*(num17*num17))
+}
+
+function areas(){
+    let num18
+    let num19
+    num18 = parseInt(document.getElementById('18').value)
+    num19 = parseInt(document.getElementById('19').value)
+    document.getElementById('resultado10').innerText = (num18 * 360) * 3.14 * (num19 * num19)
+    console.log((num18 * 360) * 3.14 * (num19 * num19))
+}
+
+function areaCe(){
+    let num20
+    let num21
+    num20 = parseInt(document.getElementById('20').value)
+    num21 = parseInt(document.getElementById('21').value)
+    document.getElementById('resultado11').innerText = 3.14 * (num20 * num20) - (num21 * num21)
+    console.log(3.14 * (num20 * num20) - (num21 * num21))
+}
+
+
+
+
+
